@@ -1,0 +1,65 @@
+[
+  {
+    "id": "notion-second-brain",
+    "title": "Notion Second Brain Template",
+    "category": "templates",
+    "tags": ["notion", "productivity", "knowledge base"],
+    "price": 14,
+    "rating": 4.9,
+    "reviews": 212,
+    "shortDescription": "A complete Notion workspace for collecting, organizing and revisiting everything you learn.",
+    "description": "This is a complete Notion workspace you can duplicate in one click.\n\nIt includes 12 pre-built databases, quick-capture inbox, weekly review board and 8 dashboard views, all fully linked together.\n\nLifetime updates included — when I improve the template, you get the new version free.",
+    "includes": [
+      "Notion workspace (link + duplicate instructions)",
+      "12 pre-built databases",
+      "8 dashboard views",
+      "Lifetime free updates"
+    ],
+    "images": ["notion-second-brain-1.svg", "notion-second-brain-2.svg"],
+    "buyLink": "",
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": "watercolor-icon-pack",
+    "title": "Watercolor Icon Pack — 200 SVG Icons",
+    "category": "icon-packs",
+    "tags": ["icons", "svg", "illustration"],
+    "price": 9,
+    "rating": 4.8,
+    "reviews": 96,
+    "shortDescription": "200 hand-painted watercolor icons in 3 colorways. SVG + PNG, free for commercial use.",
+    "description": "200 hand-painted watercolor icons, perfect for apps, landing pages and print projects.\n\nYou get SVG files (fully editable in Figma/Illustrator) and 512px PNGs, organized into 3 pastel colorways.\n\nLicense: one-time purchase, free for commercial and personal use, no attribution required.",
+    "includes": [
+      "200 SVG files (3 colorways each)",
+      "512px PNG exports",
+      "Commercial license",
+      "Figma file with all layers"
+    ],
+    "images": ["watercolor-icons-1.svg"],
+    "buyLink": "",
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": "canva-story-templates",
+    "title": "Instagram Story Templates (Canva)",
+    "category": "templates",
+    "tags": ["canva", "instagram", "social media"],
+    "price": 19,
+    "rating": 5.0,
+    "reviews": 58,
+    "shortDescription": "60 Canva story templates in 4 styles — edit, resize and publish in minutes.",
+    "description": "60 ready-to-edit Instagram story templates, built for Canva's free account.\n\n4 cohesive styles: Minimal, Bold, Cozy and Editorial. Includes cover frames, quote cards, poll templates and product announcement layouts.\n\nEach template comes with a one-click link — open, make it yours, publish.",
+    "includes": [
+      "60 Canva templates (4 styles)",
+      "Works with Canva free account",
+      "Editable fonts & colors",
+      "PDF guide on how to use them"
+    ],
+    "images": ["canva-stories-1.svg", "canva-stories-2.svg"],
+    "buyLink": "",
+    "featured": false,
+    "published": true
+  }
+]

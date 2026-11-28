@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3e8d8"/>
+      <stop offset="1" stop-color="#e8d5bc"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#g)"/>
+  <rect x="250" y="220" width="300" height="360" rx="24" fill="#faf5ec" stroke="#c9b896" stroke-width="6"/>
+  <rect x="290" y="280" width="220" height="18" rx="9" fill="#c9b896"/>
+  <rect x="290" y="330" width="220" height="14" rx="7" fill="#dccba9"/>
+  <rect x="290" y="362" width="170" height="14" rx="7" fill="#dccba9"/>
+  <rect x="290" y="430" width="220" height="60" rx="12" fill="#f1641e"/>
+  <text x="400" y="468" font-family="Georgia, serif" font-size="28" fill="#fff" text-anchor="middle">Notion</text>
+  <text x="400" y="640" font-family="Georgia, serif" font-size="26" fill="#8a7a5c" text-anchor="middle">Second Brain Template</text>
+</svg>

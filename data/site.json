@@ -1,0 +1,20 @@
+{
+  "name": "Yves Digital Goods",
+  "tagline": "Handmade templates, icon packs & presets for makers",
+  "owner": "Yves",
+  "description": "Small-batch digital goods, designed with care. Instant download, lifetime updates.",
+  "currency": "USD",
+  "buyLink": "https://buy.stripe.com/YOUR_PAYMENT_LINK",
+  "email": "you@example.com",
+  "social": {
+    "instagram": "https://instagram.com/yourhandle",
+    "twitter": "https://x.com/yourhandle"
+  },
+  "footerNote": "All products are digital. Download links are delivered by email after purchase.",
+  "about": [
+    "Hi, I'm Yves — a designer making small-batch digital goods: templates, icon packs and presets that do one thing well.",
+    "Everything here is made from scratch and delivered instantly. No subscriptions, no accounts, no physical shipping — you pay once and download straight away.",
+    "Each product ships with free updates for as long as I keep improving it, and commercial use is included by default unless a product says otherwise.",
+    "Every order is handled personally: if something isn't working or you'd like a custom variation, email me and I'll answer within a day."
+  ]
+}

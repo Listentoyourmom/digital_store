@@ -1,0 +1,32 @@
+[
+  {
+    "id": "how-to-use-lut-presets",
+    "title": "How to use LUT presets like a pro (Lightroom & DaVinci)",
+    "date": "2026-11-02",
+    "tags": ["lightroom", "photography", "workflow"],
+    "cover": "watercolor-icons-1.svg",
+    "excerpt": "A 3-step workflow: exposure first, LUT second, skin tones last. This order saves hours of back-and-forth.",
+    "body": "Every LUT pack works the same way — but most people apply the LUT first and fight with it all afternoon. Here's the order I use on every shot.\n\n## 1. Fix exposure first\n\nA LUT can't recover what the histogram clipped. Get your whites and blacks right in Develop before touching anything creative. Rule of thumb: nothing stuck to 0 or 255 in the histogram.\n\n## 2. Apply the LUT at 50–70% opacity\n\nFull-strength presets are a starting point, not a destination. Dial it down and you'll get a mood instead of a look.\n\n## 3. Check skin tones last\n\nThis is the one step that separates amateur edits from pro edits. Open the histogram and find the little bump — that's your skin. If the LUT pushed it too orange or too blue, nudge HSL or white balance until it sits where it belongs.\n\nThat's it. Two minutes per photo, no fighting the tool.",
+    "published": true
+  },
+  {
+    "id": "notion-second-brain-setup",
+    "title": "Building a Notion second brain that people actually keep using",
+    "date": "2026-10-18",
+    "tags": ["notion", "productivity"],
+    "cover": "notion-second-brain-1.svg",
+    "excerpt": "Most Notion setups die in two weeks. The fix is a 3-tier structure: capture, process, act.",
+    "body": "Ask anyone who bought a Notion template what happened to it and you'll hear the same story: exciting for a week, abandoned by month two.\n\n## The 3-tier structure that survives\n\n1. **Capture** — one inbox database, everything goes there. Zero friction. A capture system is only a system if it takes under 10 seconds to use.\n2. **Process** — a weekly 15-minute review: move inbox items into their homes or delete them. This is the only ceremony in the whole system.\n3. **Act** — your daily view shows only what you're actually working on. No archive clutter in the way.\n\nThe template in my shop ships with all 12 databases pre-linked, but you can build any of this in an afternoon. What matters is the weekly review — that habit is the second brain, the databases are just plumbing.",
+    "published": true
+  },
+  {
+    "id": "why-small-batch-digital-products",
+    "title": "Why I make small-batch digital products (and why they sell better)",
+    "date": "2026-09-30",
+    "tags": ["business", "design"],
+    "cover": "canva-stories-1.svg",
+    "excerpt": "Fewer products, made deeper. What a small catalog did to my revenue and my sanity.",
+    "body": "Two years ago I had 40 products in the shop. Each one was a quick win, each one sold a little, and between updates, support emails and new designs I was drowning.\n\n## Cutting the catalog in half doubled revenue\n\nHere's what happened when I trimmed to 12 products:\n\n- **Focus.** Every remaining product got real attention — better files, better docs, better previews.\n- **Reviews followed quality.** Average rating went from 4.6 to 4.85 because the products are actually good, not just *present*.\n- **Support got quieter.** Each product I remove is a product I never have to debug at 11pm.\n\n## The lesson\n\nBuyers don't buy more products — they buy *the* product for their specific job. Depth beats breadth, and buyers reward it with reviews.",
+    "published": true
+  }
+]
